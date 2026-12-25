@@ -139,11 +139,13 @@ dialog::backdrop { background: #03070b66; }
 
 /* --- telas estreitas: filtros na base -------------------- */
 @media (max-width: 760px) {
-  .temas { display: none; }
+  .temas { margin: 0 0 6px; padding: 3px; }
+  .temas button { min-height: 40px; font-size: 13px; }
   body { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; }
   .pagina { order: 1; }
   .trilho { order: 2; padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); }
   .trilho h1, #readout { display: none; }
+  .trilho { display: block; }
   #abas { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   #abas button { flex-direction: column; justify-content: center; gap: 2px; padding: 6px 0; font-size: 12px; min-height: 52px; }
   #abas .conta { margin: 0; }
