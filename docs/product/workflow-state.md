@@ -7,7 +7,7 @@
 - Updated: 2026-12-25 · Language: pt-BR
 - Current step: /mvp concluído · Requested scope: painel completo em autopilot, visual próprio e preparação open source
 - Autopilot: on ("faça no autopilot", 2026-12-25) · [decisões](../autodecisions/README.md)
-- Last reconciled revision: v4 (repositório Git criado sem commit, AUTO-0016)
+- Last reconciled revision: v5 (repositório público em alsvinicius/skill-manager, branch main)
 - Testing approach: tests-with-code (AUTO-0009); red commits: n/a
 - Code review policy: não adotada; último: [CRV-0002](../reviews/CRV-0002-leitores-nativos.md)
 - MVP test boundary: TASK-001 a TASK-008; teste = uso real pelo usuário
