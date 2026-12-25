@@ -51,6 +51,23 @@ function notify(message, kind = 'good') {
   if ($('#dialog').open) $('#dialog-error').textContent = kind === 'bad' ? message : '';
 }
 
+const THEME_KEY = 'skill-manager-theme';
+function applyTheme(choice) {
+  const valid = ['light', 'dark', 'auto'].includes(choice) ? choice : 'auto';
+  if (valid === 'auto') delete document.documentElement.dataset.theme;
+  else document.documentElement.dataset.theme = valid;
+  for (const button of document.querySelectorAll('[data-theme-choice]')) {
+    button.setAttribute('aria-pressed', String(button.dataset.themeChoice === valid));
+  }
+  try { localStorage.setItem(THEME_KEY, valid); } catch { /* armazenamento indisponível: vale só nesta página */ }
+}
+for (const button of document.querySelectorAll('[data-theme-choice]')) {
+  button.addEventListener('click', () => applyTheme(button.dataset.themeChoice));
+}
+let savedTheme = 'auto';
+try { savedTheme = localStorage.getItem(THEME_KEY) ?? 'auto'; } catch { /* ignora */ }
+applyTheme(savedTheme);
+
 /** Run one action at a time, then re-read the disk state. */
 async function run(action, data, message) {
   if (busy) return null;
