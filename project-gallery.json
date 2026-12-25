@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "project": { "name": "Skill Manager", "familyName": "Skill Manager", "path": "." },
+  "services": [
+    { "id": "web", "name": "Web", "portEnv": "WEB_PORT", "interfaceUrl": "http://127.0.0.1:30040" }
+  ]
+}

@@ -1,0 +1,6 @@
+/data/local/*
+!/data/local/README.md
+.project-gallery.mk
+node_modules/
+*.log
+.env*
